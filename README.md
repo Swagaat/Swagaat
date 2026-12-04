@@ -19,7 +19,6 @@ I build applied machine learning and full-stack software, with a focus on turnin
 | [DocsQA](https://github.com/Swagaat/Docsqa) | RAG pipeline design: document parsing, chunking with overlap, citation URLs, tested with pytest | Python, pytest, ruff | In progress |
 | [Bay Area environmental analysis](https://github.com/Swagaat/App_2201) | Data cleaning, EDA, and Random Forest / Gradient Boosting regression on pollution and asthma indicators, with an honest write-up of its limits | pandas, scikit-learn, GeoPandas | Academic prototype |
 | [Portfolio website](https://github.com/Swagaat/Swagaat.github.io) | Accessible static site with light/dark themes, case studies and interactive demos | HTML, CSS, JavaScript | Live |
-| [ML coursework](https://github.com/Swagaat/HW-AI) | Preprocessing pipelines and classification exercises | scikit-learn, pandas | Coursework |
 
 ## Tech I work with
 
