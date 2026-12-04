@@ -1,26 +1,35 @@
 # Hi, I'm Swagat Neupane
 
-I'm developing my skills in applied machine learning and full-stack software engineering, with a focus on turning data and practical problems into useful software.
+I build applied machine learning and full-stack software, with a focus on turning messy data and real problems into tools people can use.
 
-I'm interested in **AI/ML Engineer**, **Forward Deployed Engineer**, and **Full-Stack Software Engineer (AI)** opportunities.
+**Looking for:** AI/ML Engineer · Forward Deployed Engineer · Software Engineer (AI) roles
 
-## Current focus
+🌐 [swagaat.github.io](https://swagaat.github.io/) · 📄 [Resume](https://swagaat.github.io/assets/Swagat_Neupane_Resume.pdf)
 
-- Building **RestroPilot**, my capstone project.
-- Strengthening reproducible data workflows, model evaluation, and application development.
-- Documenting the decisions, limitations, and lessons behind my projects.
+## What I'm building now
 
-## Explore my work
+- **[DocsQA](https://github.com/Swagaat/Docsqa)**: a retrieval-augmented (RAG) assistant that answers questions about the scikit-learn and pandas docs and cites the exact section it used. The ingestion pipeline (docs parser and chunker, with tests) is done; retrieval, the LLM answer step and evaluation are next.
+- **RestroPilot**: my capstone project.
 
-| Repository | What it contains | Status |
-| --- | --- | --- |
-| [Bay Area environmental data analysis](https://github.com/Swagaat/App_2201) | Data cleaning, visualizations, and regression experiments using pollution and asthma indicators | Academic prototype; reproducibility fixes needed |
-| [Personal website](https://github.com/Swagaat/Swagaat.github.io) | HTML, CSS, and JavaScript website with a calculator exercise | Early web development project |
-| [Machine learning and pandas coursework](https://github.com/Swagaat/HW-AI) | Classification pipeline exercises and tabular data analysis | Learning archive |
-| [Data preparation coursework](https://github.com/Swagaat/AI-Hw) | Missing values, joins, date parsing, and time-series exercises | Learning archive |
+## Featured projects
 
-## Technical foundations
+| Project | What it shows | Stack | Status |
+| --- | --- | --- | --- |
+| [DocsQA](https://github.com/Swagaat/Docsqa) | RAG pipeline design: document parsing, chunking with overlap, citation URLs, tested with pytest | Python, pytest, ruff | In progress |
+| [Bay Area environmental analysis](https://github.com/Swagaat/App_2201) | Data cleaning, EDA, and Random Forest / Gradient Boosting regression on pollution and asthma indicators, with an honest write-up of its limits | pandas, scikit-learn, GeoPandas | Academic prototype |
+| [Portfolio website](https://github.com/Swagaat/Swagaat.github.io) | Accessible static site with light/dark themes, case studies and interactive demos | HTML, CSS, JavaScript | Live |
+| [ML coursework](https://github.com/Swagaat/HW-AI) | Preprocessing pipelines and classification exercises | scikit-learn, pandas | Coursework |
 
-**Python · pandas · NumPy · scikit-learn · Matplotlib · Seaborn · HTML · CSS · JavaScript**
+## Tech I work with
 
-My older repositories record my coursework and learning progression. The projects linked above provide a starting point for exploring that work.
+**Languages:** Python · C++ · C · JavaScript · SQL · HTML/CSS
+**ML & data:** pandas · NumPy · scikit-learn · Matplotlib · Seaborn · Jupyter
+**Tools:** Git · GitHub · pytest · ruff
+
+## How I work
+
+I write down the decisions, limitations and next steps behind each project, so a reader can see what works today and what doesn't yet.
+
+---
+
+My other repositories are coursework (data structures, algorithms, databases, C/C++) that show how I got here. The projects above are the best place to start.
